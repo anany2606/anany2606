@@ -117,7 +117,7 @@ I'm **Ananya Pandit**, a Python and Django backend developer and a Machine Learn
 <img src="https://github-readme-stats.vercel.app/api?username=anany2606&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anany2606&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anany2606&theme=tokyonight&hide_border=true&background=0D1117" height="165" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=anany2606&theme=tokyonight&hide_border=true&background=0D1117" height="165" alt="GitHub Streak" />
 
 <img src="https://github-profile-trophy.vercel.app/?username=anany2606&theme=onedark&no-frame=true&no-bg=true&margin-w=6" alt="GitHub Trophies" />
 
