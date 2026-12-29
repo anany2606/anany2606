@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Ananya%20Pandit&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Python%20%26%20Django%20Developer%20%7C%20Machine%20Learning%20%7C%20Data%20Analytics&descAlignY=60&descSize=16" width="100%" alt="Ananya Pandit Banner" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0284C7&center=true&vCenter=true&width=700&lines=Full-Stack+Python+%26+Django+Developer;Machine+Learning+%7C+Data+Analytics;Building+end-to-end+web+apps+and+data+products" alt="Typing SVG" />
-</a>
+<img src="assets/banner.png" width="100%" alt="Ananya Pandit Banner" />
 
 [![Email](https://img.shields.io/badge/Email-ananyapandit1326%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ananyapandit1326@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%40anany2606-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anany2606)
